@@ -154,6 +154,14 @@ if context.repetition and context.cardarea == G.play then
 }
 ```
 ---
+This context is used for card effects triggered at the end of the round (e.g.: gold cards)
+```lua
+if context.playing_card_end_of_round then
+{
+	end_of_round = true
+}
+```
+---
 This context is used for triggering editions on jokers before they score. *(used for chips/mult)*
 ```lua
 if context.pre_joker then
